@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build output
+build/
+dist/
+
+# The index, settings and model live in %LOCALAPPDATA%\ask_my_files - never in this folder.
+*.sqlite3*
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
